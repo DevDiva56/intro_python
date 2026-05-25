@@ -42,6 +42,22 @@ text ="hello world"
 
 # String slicing
 # Given email = "brenda@example.com", extract and print just the username part (before the @).
-email = "brenda@example.com"
-username = email[:6]
-print(username)
+# email = "brenda@example.com"
+# username = email[:6]
+# print(username)
+
+# Basic arithmetic
+# Store your age in a variable. Calculate and print what year you were born.
+# age = 28
+# current_year = 2025
+# born = int(age) - int(current_year)
+# print("Born in:", born)
+
+# Division and modulo
+# You have 17 apples to share equally among 5 people. Print how many each person gets AND how many are left over.
+# apples = 17
+# people = 5
+# each = 
+# leftover = 
+# print("Each gets:", each)
+# print("Leftover:", leftover)
